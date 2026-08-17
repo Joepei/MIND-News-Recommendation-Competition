@@ -1,0 +1,33 @@
+# Microsoft MIND data (download separately under the dataset license)
+MINDlarge_train/
+MINDlarge_dev/
+MINDlarge_test/
+MINDlarge_*.zip
+
+# Generated features, models, predictions, and submission archives
+artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and local configuration
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Jupyter and IDE state
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini

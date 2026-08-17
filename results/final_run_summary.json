@@ -1,0 +1,50 @@
+{
+  "completed_at": "2026-08-16T17:30:41.497577",
+  "xgboost_version": "3.2.0",
+  "selected_trees": 291,
+  "negative_ratio": 4,
+  "final_train_rows": 10082218,
+  "final_train_impressions": 1363386,
+  "development_rows": 14085557,
+  "development_impressions": 376471,
+  "elapsed_minutes": 6.161588740000055,
+  "features": [
+    "log_article_clicks",
+    "log_category_clicks",
+    "log_subcategory_clicks",
+    "article_seen",
+    "log_history_length",
+    "history_category_count",
+    "history_subcategory_count",
+    "history_category_share",
+    "history_subcategory_share",
+    "category_log_lift",
+    "subcategory_log_lift",
+    "personalized_taxonomy_score",
+    "log_candidate_set_size",
+    "empty_history",
+    "category_available",
+    "subcategory_available"
+  ],
+  "model_parameters": {
+    "objective": "rank:ndcg",
+    "eval_metric": [
+      "ndcg@5",
+      "ndcg@10"
+    ],
+    "tree_method": "hist",
+    "device": "cuda",
+    "lambdarank_pair_method": "topk",
+    "lambdarank_num_pair_per_sample": 13,
+    "lambdarank_normalization": true,
+    "learning_rate": 0.05,
+    "max_depth": 7,
+    "min_child_weight": 20.0,
+    "subsample": 1.0,
+    "colsample_bytree": 0.9,
+    "reg_lambda": 5.0,
+    "max_bin": 256,
+    "random_state": 42,
+    "n_jobs": -1
+  }
+}
